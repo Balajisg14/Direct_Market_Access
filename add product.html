@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Add Product - Organic Farm</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #fdfdfd;
+      color: #333;
+    }
+
+    header {
+      background-color: #fff;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: 600;
+      color: #3a8646;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #3a8646;
+    }
+
+    .hero-title {
+      background-color: #e8f5e9;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .hero-title h1 {
+      font-size: 36px;
+      color: #2e7d32;
+    }
+
+    .form-section {
+      max-width: 700px;
+      background-color: #ffffff;
+      margin: 40px auto;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+
+    .form-section h2 {
+      margin-bottom: 25px;
+      color: #3a8646;
+    }
+
+    form input, form select, form textarea {
+      width: 100%;
+      padding: 14px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+
+    form button {
+      padding: 14px 30px;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    form button:hover {
+      background-color: #388e3c;
+    }
+
+    footer {
+      background-color: #2e7d32;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">🌿 Organic Farm</div>
+    <nav>
+      <a href="farmers.html">Home</a>
+      <a href="about us.html">About</a>
+      <a href="contacts.html">Contact</a>
+      <a href="orders page.html">Orders</a>
+      <a href="services.html">Service</a>
+      <a href="logout.html">Logout</a>
+    </nav>
+  </header>
+
+  <div class="hero-title">
+    <h1>📦 Add Your Fresh Product</h1>
+  </div>
+
+  <div class="form-section">
+    <h2>Product Information</h2>
+    <form action="#" method="POST">
+      <input type="text" name="productName" placeholder="Product Name" required />
+      <input type="number" name="quantity" placeholder="Quantity (in Kg)" required />
+      <input type="number" name="price" placeholder="Price (₹ per Kg)" required />
+      <select name="category" required>
+        <option value="">Select Category</option>
+        <option value="Vegetable">Vegetable</option>
+        <option value="Fruit">Fruit</option>
+        <option value="Grain">Grain</option>
+        <option value="Dairy">Dairy</option>
+      </select>
+      <textarea name="description" placeholder="Product Description..." rows="5" required></textarea>
+      <input type="file" name="productImage" accept="image/*" />
+      <button type="submit">Add Product</button>
+    </form>
+  </div>
+
+  <footer style="background: #2e7d32; color: white; padding: 60px 20px; font-family: 'Poppins', sans-serif;">
+  <div style="display: flex; flex-wrap: wrap; justify-content: space-between; max-width: 1200px; margin: auto;">
+    
+    <!-- Contact Info -->
+    <div style="flex: 1 1 250px; margin: 20px;">
+      <h2 style="font-size: 24px; margin-bottom: 20px;">📍 Contact Us</h2>
+      <p style="font-size: 18px;">Thindal, Erode, India</p>
+      <p style="font-size: 18px;">📧 <a href="mailto:sgbalaji05@gmail.com" style="color: white;">sgbalaji05@gmail.com</a></p>
+      <p style="font-size: 18px;">📞 <a href="tel:+916362365545" style="color: white;">+91 6362365545</a></p>
+      <div style="margin-top: 15px;">
+        <a href="#"><img src="https://img.icons8.com/color/36/twitter--v1.png"/></a>
+        <a href="#"><img src="https://img.icons8.com/color/36/facebook-new.png"/></a>
+        <a href="#"><img src="https://img.icons8.com/color/36/linkedin.png"/></a>
+        <a href="#"><img src="https://img.icons8.com/color/36/youtube-play.png"/></a>
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div style="flex: 1 1 150px; margin: 20px;">
+      <h2 style="font-size: 24px; margin-bottom: 20px;">🧭 Quick Links</h2>
+      <ul style="list-style: none; padding-left: 0; font-size: 18px; line-height: 1.8;">
+        <li><a href="index.html" style="color: white; text-decoration: none;">→ Home</a></li>
+        <li><a href="about.html" style="color: white; text-decoration: none;">→ About Us</a></li>
+        <li><a href="add product.html" style="color: white; text-decoration: none;">→ Add Product</a></li>
+        <li><a href="orders page.html" style="color: white; text-decoration: none;">→ Orders</a></li>
+        <li><a href="contact.html" style="color: white; text-decoration: none;">→ Contact</a></li>
+        <li><a href="login.html" style="color: white; text-decoration: none;">→ Login</a></li>
+      </ul>
+    </div>
+
+    <!-- Newsletter -->
+    <div style="flex: 1 1 300px; margin: 20px; background-color: #43a047; padding: 25px; border-radius: 10px;">
+      <h2 style="font-size: 24px; margin-bottom: 15px;">📬 Newsletter</h2>
+      <p style="font-size: 18px; margin-bottom: 20px;">Subscribe to get the latest updates and offers.</p>
+      <form>
+        <input type="email" placeholder="Your Email" required
+               style="padding: 12px; width: 65%; border: none; font-size: 16px; border-radius: 5px 0 0 5px;">
+        <button type="submit"
+                style="padding: 12px 18px; border: none; font-size: 16px; background-color: #1b5e20; color: white; border-radius: 0 5px 5px 0;">
+          Sign Up
+        </button>
+      </form>
+    </div>
+  </div>
+  
+  <div style="text-align: center; margin-top: 40px; border-top: 1px solid rgba(255,255,255,0.2); padding-top: 25px;">
+    <p style="font-size: 16px;">&copy; 2025 Organic Farm. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>

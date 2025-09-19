@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Order Confirmation for Direct Market Access">
+    <title>Order Confirmation - Direct Market Access</title>
+    
+    <!-- Styles -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f9fa;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            color: #333;
+        }
+        .container {
+            margin: 10% auto;
+            padding: 50px;
+            background: linear-gradient(135deg, #28a745, #218838);
+            color: #fff;
+            max-width: 500px;
+            border-radius: 20px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+        }
+        h1 {
+            font-size: 36px;
+        }
+        p {
+            font-size: 18px;
+            margin: 15px 0;
+        }
+        .btn {
+            background-color: #ffc107;
+            color: #333;
+            padding: 12px 25px;
+            text-decoration: none;
+            font-size: 20px;
+            border-radius: 10px;
+            font-weight: bold;
+            display: inline-block;
+            transition: 0.3s ease-in-out;
+            box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+        }
+        .btn:hover {
+            background-color: #ff9800;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <form action="/submit-order" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <input type="text" name="product" placeholder="Product Name" required>
+        <input type="number" name="quantity" placeholder="Quantity" required>
+        <button type="submit">Submit Order</button>
+    </form>
+    
+    <div class="container">
+        <h1>🎉 Congratulations! 🎉</h1>
+        <p>Your order has been placed successfully.</p>
+        <p>Thank you for choosing Direct Market Access. Your order will be delivered soon.</p>
+        <a href="/" class="btn">🏠 Back to Home</a>
+    </div>
+
+    <!-- Redirect after 5 seconds -->
+    <script>
+        setTimeout(() => {
+            window.location.href = "/";
+        }, 5000);
+    </script>
+</body>
+</html>

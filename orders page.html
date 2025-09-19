@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Orders</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fff;
+      color: #333;
+    }
+
+    header {
+      background-color: #2e7d32;
+      padding: 20px 0;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    header .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 20px;
+    }
+
+    header img {
+      height: 45px;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      font-size: 16px;
+    }
+
+    nav a:hover {
+      color: #ffc107;
+    }
+
+    .section-header {
+      background-color: #e8f5e9;
+      padding: 60px 20px 40px;
+      text-align: center;
+    }
+
+    .section-header h2 {
+      font-size: 36px;
+      color: #2e7d32;
+      margin: 0;
+    }
+
+    .orders-container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: #ffffff;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    th, td {
+      padding: 15px;
+      text-align: center;
+      font-size: 16px;
+    }
+
+    th {
+      background-color: #2e7d32;
+      color: white;
+      text-transform: uppercase;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f9f9f9;
+    }
+
+    .status {
+      font-weight: bold;
+      padding: 5px 10px;
+      border-radius: 6px;
+    }
+
+    .status.Pending {
+      background-color: #fff3cd;
+      color: #856404;
+    }
+
+    .status.Shipped {
+      background-color: #d4edda;
+      color: #155724;
+    }
+
+    .status.Delivered {
+      background-color: #cce5ff;
+      color: #004085;
+    }
+
+    footer {
+      margin-top: 60px;
+      padding: 30px 20px;
+      background-color: #2e7d32;
+      color: white;
+      text-align: center;
+    }
+
+    @media screen and (max-width: 768px) {
+      header .nav-container {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      nav {
+        margin-top: 10px;
+      }
+
+      nav a {
+        margin-left: 0;
+        margin-right: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <div class="nav-container">
+    <img src="https://png.pngtree.com/template/20190911/ourmid/pngtree-farm-logo-template-image_305403.jpg" alt="Farmers Logo">
+    <nav>
+    <a href="farmers.html">Home</a>
+    <a href="about us.html">About Us</a>
+    <a href="contacts.html">Contact</a>
+    <a href="add product.html">Add Product</a>
+    <a href="services.html">Service</a>
+    <a href="login.html">Logout</a>
+  </nav>
+  </div>
+</header>
+
+<!-- Section Title -->
+<section class="section-header">
+  <h2>Your Orders</h2>
+</section>
+
+<!-- Order Table -->
+<div class="orders-container">
+  <table>
+    <thead>
+      <tr>
+        <th>Order ID</th>
+        <th>Buyer Name</th>
+        <th>Product</th>
+        <th>Quantity</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody id="orderTableBody">
+      <!-- Dynamic Data -->
+    </tbody>
+  </table>
+</div>
+
+<!-- Footer -->
+<footer style="background: #2e7d32; color: white; padding: 60px 20px; font-family: 'Poppins', sans-serif;">
+  <div style="display: flex; flex-wrap: wrap; justify-content: space-between; max-width: 1200px; margin: auto;">
+    
+    <!-- Contact Info -->
+    <div style="flex: 1 1 250px; margin: 20px;">
+      <h2 style="font-size: 24px; margin-bottom: 20px;">📍 Contact Us</h2>
+      <p style="font-size: 18px;">Thindal, Erode, India</p>
+      <p style="font-size: 18px;">📧 <a href="mailto:sgbalaji05@gmail.com" style="color: white;">sgbalaji05@gmail.com</a></p>
+      <p style="font-size: 18px;">📞 <a href="tel:+916362365545" style="color: white;">+91 6362365545</a></p>
+      <div style="margin-top: 15px;">
+        <a href="#"><img src="https://img.icons8.com/color/36/twitter--v1.png"/></a>
+        <a href="#"><img src="https://img.icons8.com/color/36/facebook-new.png"/></a>
+        <a href="#"><img src="https://img.icons8.com/color/36/linkedin.png"/></a>
+        <a href="#"><img src="https://img.icons8.com/color/36/youtube-play.png"/></a>
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div style="flex: 1 1 150px; margin: 20px;">
+      <h2 style="font-size: 24px; margin-bottom: 20px;">🧭 Quick Links</h2>
+      <ul style="list-style: none; padding-left: 0; font-size: 18px; line-height: 1.8;">
+        <li><a href="index.html" style="color: white; text-decoration: none;">→ Home</a></li>
+        <li><a href="about.html" style="color: white; text-decoration: none;">→ About Us</a></li>
+        <li><a href="add product.html" style="color: white; text-decoration: none;">→ Add Product</a></li>
+        <li><a href="orders page.html" style="color: white; text-decoration: none;">→ Orders</a></li>
+        <li><a href="contact.html" style="color: white; text-decoration: none;">→ Contact</a></li>
+        <li><a href="login.html" style="color: white; text-decoration: none;">→ Login</a></li>
+      </ul>
+    </div>
+
+    <!-- Newsletter -->
+    <div style="flex: 1 1 300px; margin: 20px; background-color: #43a047; padding: 25px; border-radius: 10px;">
+      <h2 style="font-size: 24px; margin-bottom: 15px;">📬 Newsletter</h2>
+      <p style="font-size: 18px; margin-bottom: 20px;">Subscribe to get the latest updates and offers.</p>
+      <form>
+        <input type="email" placeholder="Your Email" required
+               style="padding: 12px; width: 65%; border: none; font-size: 16px; border-radius: 5px 0 0 5px;">
+        <button type="submit"
+                style="padding: 12px 18px; border: none; font-size: 16px; background-color: #1b5e20; color: white; border-radius: 0 5px 5px 0;">
+          Sign Up
+        </button>
+      </form>
+    </div>
+  </div>
+  
+  <div style="text-align: center; margin-top: 40px; border-top: 1px solid rgba(255,255,255,0.2); padding-top: 25px;">
+    <p style="font-size: 16px;">&copy; 2025 Organic Farm. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- JS Script for Orders -->
+<script>
+  const orders = [
+    { orderId: "123", buyerName: "John Doe", product: "Tomatoes", quantity: 10, status: "Pending" },
+    { orderId: "124", buyerName: "Jane Smith", product: "Carrots", quantity: 5, status: "Shipped" },
+    { orderId: "125", buyerName: "Adam Lee", product: "Potatoes", quantity: 20, status: "Delivered" }
+  ];
+
+  const tbody = document.getElementById("orderTableBody");
+
+  orders.forEach(order => {
+    const row = document.createElement("tr");
+    row.innerHTML = `
+      <td>${order.orderId}</td>
+      <td>${order.buyerName}</td>
+      <td>${order.product}</td>
+      <td>${order.quantity}</td>
+      <td><span class="status ${order.status}">${order.status}</span></td>
+    `;
+    tbody.appendChild(row);
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Organic Products</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #fff;
+      color: #333;
+    }
+
+    header {
+      background-color: rgba(255, 255, 255, 0.9);
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: absolute;
+      width: 100%;
+      z-index: 2;
+    }
+
+    header .logo {
+      font-size: 24px;
+      font-weight: 600;
+      color: #3a8646;
+    }
+
+    nav a {
+      margin-left: 30px;
+      color: #333;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #3a8646;
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6') center/cover no-repeat;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      text-align: center;
+      color: white;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.5);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-content h1 {
+      font-size: 48px;
+      margin-bottom: 20px;
+      letter-spacing: 2px;
+    }
+
+    .hero-content button {
+      padding: 12px 25px;
+      background-color: #4CAF50;
+      border: none;
+      color: white;
+      font-size: 16px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .section h2 {
+      margin-bottom: 40px;
+      color: #3a8646;
+      font-size: 32px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .feature-card {
+      background: #f9f9f9;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .feature-card h3 {
+      margin-bottom: 10px;
+      color: #3a8646;
+    }
+
+    .feature-card p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    .mission {
+      background-color: #e0f2df;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .mission p {
+      max-width: 800px;
+      margin: auto;
+      color: #333;
+      font-size: 16px;
+    }
+
+    .certifications {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 40px;
+      margin-top: 30px;
+    }
+
+    .certifications img {
+      width: 80px;
+      height: auto;
+      opacity: 0.8;
+    }
+
+    @media screen and (max-width: 600px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      nav {
+        margin-top: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">🌿 Organic Farm</div>
+     <nav>
+    <a href="about us.html">About Us</a>
+    <a href="contacts.html">Contact</a>
+    <a href="add product.html">Add Product</a>
+    <a href="orders page.html">Orders</a>
+    <a href="services.html">Service</a>
+    <a href="login.html">Logout</a>
+  </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Premium Organic Products 100%</h1>
+      <button>PRODUCT</button>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>What We Have to Offer</h2>
+    <div class="features">
+      <div class="feature-card">
+        <h3>Green Farming</h3>
+        <p>Using eco-friendly methods for sustainable agriculture and reducing carbon footprint.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Fresh Products</h3>
+        <p>Delivering freshly harvested fruits and vegetables straight from our farms.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Regional Shipping</h3>
+        <p>Quick and reliable delivery to local regions while keeping produce fresh.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Social Ethics</h3>
+        <p>Empowering farmers and promoting community-based agricultural practices.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="mission">
+    <p>
+      Our objective is to collaboratively promote organic farming methods of empowerment, as well as continue to assertively leverage existing parallel products while promoting personal employee growth.
+    </p>
+    <div class="certifications">
+      <img src="https://cdn-icons-png.flaticon.com/512/2913/2913465.png" alt="Eco Friendly" />
+      <img src="https://cdn-icons-png.flaticon.com/512/2913/2913462.png" alt="Organic Seal" />
+      <img src="https://cdn-icons-png.flaticon.com/512/2913/2913457.png" alt="Green Certified" />
+    </div>
+  </section>
+  <footer style="background: #2e7d32; color: white; padding: 60px 20px; font-family: 'Poppins', sans-serif;">
+  <div style="display: flex; flex-wrap: wrap; justify-content: space-between; max-width: 1200px; margin: auto;">
+    
+    <!-- Contact Info -->
+    <div style="flex: 1 1 250px; margin: 20px;">
+      <h2 style="font-size: 24px; margin-bottom: 20px;">📍 Contact Us</h2>
+      <p style="font-size: 18px;">Thindal, Erode, India</p>
+      <p style="font-size: 18px;">📧 <a href="mailto:sgbalaji05@gmail.com" style="color: white;">sgbalaji05@gmail.com</a></p>
+      <p style="font-size: 18px;">📞 <a href="tel:+916362365545" style="color: white;">+91 6362365545</a></p>
+      <div style="margin-top: 15px;">
+        <a href="#"><img src="https://img.icons8.com/color/36/twitter--v1.png"/></a>
+        <a href="#"><img src="https://img.icons8.com/color/36/facebook-new.png"/></a>
+        <a href="#"><img src="https://img.icons8.com/color/36/linkedin.png"/></a>
+        <a href="#"><img src="https://img.icons8.com/color/36/youtube-play.png"/></a>
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div style="flex: 1 1 150px; margin: 20px;">
+      <h2 style="font-size: 24px; margin-bottom: 20px;">🧭 Quick Links</h2>
+      <ul style="list-style: none; padding-left: 0; font-size: 18px; line-height: 1.8;">
+        <li><a href="index.html" style="color: white; text-decoration: none;">→ Home</a></li>
+        <li><a href="about.html" style="color: white; text-decoration: none;">→ About Us</a></li>
+        <li><a href="add product.html" style="color: white; text-decoration: none;">→ Add Product</a></li>
+        <li><a href="orders page.html" style="color: white; text-decoration: none;">→ Orders</a></li>
+        <li><a href="contact.html" style="color: white; text-decoration: none;">→ Contact</a></li>
+        <li><a href="login.html" style="color: white; text-decoration: none;">→ Login</a></li>
+      </ul>
+    </div>
+
+    <!-- Newsletter -->
+    <div style="flex: 1 1 300px; margin: 20px; background-color: #43a047; padding: 25px; border-radius: 10px;">
+      <h2 style="font-size: 24px; margin-bottom: 15px;">📬 Newsletter</h2>
+      <p style="font-size: 18px; margin-bottom: 20px;">Subscribe to get the latest updates and offers.</p>
+      <form>
+        <input type="email" placeholder="Your Email" required
+               style="padding: 12px; width: 65%; border: none; font-size: 16px; border-radius: 5px 0 0 5px;">
+        <button type="submit"
+                style="padding: 12px 18px; border: none; font-size: 16px; background-color: #1b5e20; color: white; border-radius: 0 5px 5px 0;">
+          Sign Up
+        </button>
+      </form>
+    </div>
+  </div>
+  
+  <div style="text-align: center; margin-top: 40px; border-top: 1px solid rgba(255,255,255,0.2); padding-top: 25px;">
+    <p style="font-size: 16px;">&copy; 2025 Organic Farm. All rights reserved.</p>
+  </div>
+</footer>
+
+
+</body>
+</html>

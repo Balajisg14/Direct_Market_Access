@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Order - Direct Market Access</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(45deg, #ff9a9e, #fad0c4, #fad0c4, #fbc2eb);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            animation: gradientBG 5s infinite alternate;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: left; }
+            100% { background-position: right; }
+        }
+
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+            animation: fadeIn 1.5s ease-in;
+            width: 400px;
+            text-align: center;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        h2 {
+            color: #ff4b5c;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 10px;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 2px solid #ff4b5c;
+            border-radius: 5px;
+        }
+
+        button {
+            background: #ff4b5c;
+            color: rgb(15, 24, 190);
+            border: none;
+            padding: 10px;
+            margin-top: 15px;
+            width: 90%;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #1fd040;
+        }
+
+        .order-details {
+            margin-top: 20px;
+            padding: 10px;
+            background: #f8f8f8;
+            border-radius: 5px;
+            text-align: left;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>View Order - Direct Market Access</h2>
+        <form id="viewOrderForm">
+            <label for="orderID">Enter Order ID:</label>
+            <input type="text" id="orderID" required>
+            <button type="submit">View Order</button>
+            <button type="submit" class="btn"><a href="return.html">Return Order</button></a>
+        </form>
+        <div class="order-details" id="orderDetails">
+            <h3>Order Details</h3>
+            <p><strong>Order ID:</strong> <span id="orderIdDisplay"></span></p>
+            <p><strong>Product:</strong> Fresh Vegetables</p>
+            <p><strong>Quantity:</strong> 50kg</p>
+            <p><strong>Price:</strong> $100</p>
+            <p><strong>Farmer:</strong> John Doe</p>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById("viewOrderForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+            document.getElementById("orderDetails").style.display = "block";
+            document.getElementById("orderIdDisplay").innerText = document.getElementById("orderID").value;
+        });
+    </script>
+</body>
+</html>

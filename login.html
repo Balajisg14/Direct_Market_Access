@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Farmer & Buyer Login</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #e9f5ee;
+      display: flex;
+      height: 100vh;
+    }
+
+    .left-panel {
+      flex: 1;
+      background-color: #007f4f;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 40px;
+    }
+
+    .left-panel h1 {
+      font-size: 30px;
+      margin-bottom: 15px;
+    }
+
+    .left-panel p {
+      font-size: 16px;
+      text-align: center;
+      max-width: 300px;
+    }
+
+    .left-panel .video-button {
+      margin-top: 20px;
+      background-color: white;
+      color: #007f4f;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 25px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .right-panel {
+      flex: 1;
+      background-color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 60px 40px;
+    }
+
+    .form-container {
+      max-width: 400px;
+      margin: 0 auto;
+    }
+
+    .form-container h2 {
+      color: #333;
+      margin-bottom: 30px;
+      text-align: center;
+    }
+
+    input, select, button {
+      width: 100%;
+      padding: 14px;
+      margin: 12px 0;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+    }
+
+    button {
+      background-color: #28a745;
+      color: white;
+      border: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background-color: #218838;
+    }
+
+    .toggle-link {
+      margin-top: 10px;
+      text-align: center;
+      font-size: 14px;
+      color: #007bff;
+      cursor: pointer;
+    }
+
+    .toggle-link:hover {
+      text-decoration: underline;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .logo {
+      width: 80px;
+      margin-bottom: 20px;
+    }
+
+    .disclaimer {
+      font-size: 12px;
+      color: #555;
+      margin-top: 10px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="left-panel">
+  <img src="https://cdn-icons-png.flaticon.com/512/135/135620.png" alt="Logo" class="logo" />
+  <h1>We are here to help farmers</h1>
+  <p>We stand by the farmer with the billions of liras we spend on agriculture every year.</p>
+
+  <!-- ✅ Farmer Image -->
+  <img 
+    src="https://thehillstimes.in/wp-content/uploads/2023/05/WhatsApp-Image-2023-05-03-at-12.28.37-AM.jpeg"
+    alt="Farmer"
+    style="width: 250px; border-radius: 12px; margin-top: 30px; box-shadow: 0 4px 10px rgba(0,0,0,0.3);"
+  />
+
+
+</div>
+
+
+  <div class="right-panel">
+  <div class="form-container">
+    <!-- Login Form -->
+    <div id="loginFormContainer">
+      <h2>Login</h2>
+      <form id="loginForm">
+        <input type="email" id="loginEmail" placeholder="Email" required />
+        <input type="password" id="loginPassword" placeholder="Password" required />
+        <select id="loginUserType" required>
+          <option value="">Select User Type</option>
+          <option value="farmer">Farmer</option>
+          <option value="buyer">Buyer</option>
+        </select>
+
+        <!-- 🔒 Forgot Password -->
+        <div class="toggle-link" style="text-align: right;" onclick="forgotPassword()">Forgot Password?</div>
+
+        <button type="submit">SIGN IN</button>
+      </form>
+
+      <!-- 🌐 Social Login Buttons -->
+      <div style="margin-top: 20px; text-align: center;">
+        <button onclick="googleLogin()" style="background-color: #ffffff; color: #444; border: 1px solid #ccc; padding: 10px; width: 100%; margin-bottom: 10px; border-radius: 6px; display: flex; align-items: center; justify-content: center;">
+          <img src="https://www.svgrepo.com/show/475656/google-color.svg" width="20" style="margin-right: 10px;"> Sign in with Google
+        </button>
+        <button onclick="facebookLogin()" style="background-color: #3b5998; color: #fff; padding: 10px; width: 100%; border: none; border-radius: 6px; display: flex; align-items: center; justify-content: center;">
+          <img src="https://www.svgrepo.com/show/157810/facebook.svg" width="20" style="margin-right: 10px;"> Sign in with Facebook
+        </button>
+      </div>
+
+      <div class="disclaimer">By signing in you agree to our Terms and Privacy Policy.</div>
+      <div class="toggle-link" onclick="toggleForms()">Don't have an account? Sign Up</div>
+    </div>
+
+    <!-- Signup Form -->
+    <div id="signupFormContainer" class="hidden">
+      <h2>Create Account</h2>
+      <form id="signupForm">
+        <input type="text" id="signupName" placeholder="Full Name" required />
+        <input type="email" id="signupEmail" placeholder="Email" required />
+        <input type="password" id="signupPassword" placeholder="Password" required />
+        <select id="signupUserType" required>
+          <option value="">Select User Type</option>
+          <option value="farmer">Farmer</option>
+          <option value="buyer">Buyer</option>
+        </select>
+        <button type="submit">SIGN UP</button>
+      </form>
+      <div class="toggle-link" onclick="toggleForms()">Already have an account? Login</div>
+    </div>
+  </div>
+</div>
+
+  </div>
+
+  <script>
+    function toggleForms() {
+      document.getElementById("loginFormContainer").classList.toggle("hidden");
+      document.getElementById("signupFormContainer").classList.toggle("hidden");
+    }
+
+    // Login
+    document.getElementById("loginForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const userType = document.getElementById("loginUserType").value;
+
+      if (userType === "farmer") {
+        window.location.href = "farmers.html";
+      } else if (userType === "buyer") {
+        window.location.href = "index.html";
+      } else {
+        alert("Please select a valid user type.");
+      }
+    });
+
+    // Signup
+    document.getElementById("signupForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const name = document.getElementById("signupName").value;
+      const email = document.getElementById("signupEmail").value;
+      const password = document.getElementById("signupPassword").value;
+      const userType = document.getElementById("signupUserType").value;
+
+      if (!name || !email || !password || !userType) {
+        alert("Please fill all fields.");
+        return;
+      }
+
+      alert("Account created successfully! Redirecting to login...");
+      toggleForms();
+    });
+  </script>
+</body>
+</html>

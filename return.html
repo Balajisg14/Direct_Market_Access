@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Return</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(45deg, #19a938, #4f8a67, #b45a10, #b45a10);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            animation: gradientBG 5s infinite alternate;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: left; }
+            100% { background-position: right; }
+        }
+
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+            animation: fadeIn 1.5s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        h2 {
+            text-align: center;
+            color: #ff4b5c;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 2px solid #ff4b5c;
+            border-radius: 5px;
+        }
+
+        button {
+            background: #ff4b5c;
+            color: white;
+            border: none;
+            padding: 10px;
+            margin-top: 15px;
+            width: 100%;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #d43f4e;
+        }
+
+        .message {
+            text-align: center;
+            margin-top: 15px;
+            font-weight: bold;
+            color: green;
+            animation: fadeIn 1s ease-in-out;
+        }
+    </style>
+</head>
+
+<body>
+    
+    <div class="container">
+        <h2>Direct Market Access - Order Return </h2>
+        <form id="returnForm">
+            <label for="orderID">Order ID:</label>
+            <input type="text" id="orderID" required>
+
+            <label for="reason">Reason for Return:</label>
+            <select id="reason" required>
+                <option value="damaged">Damaged Product</option>
+                <option value="wrong-item">Wrong Item Received</option>
+                <option value="other">Other</option>
+            </select>
+
+            <label for="details">Additional Details:</label>
+            <textarea id="details" rows="3"></textarea>
+
+            <button type="submit">Submit Return</button>
+        </form>
+        <p class="message" id="responseMessage" style="display: none;">Return request submitted!</p>
+    </div>
+   
+
+    <script>
+        document.getElementById("returnForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+            document.getElementById("responseMessage").style.display = "block";
+        });
+    </script>
+</body>
+</html>
